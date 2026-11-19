@@ -28,6 +28,18 @@ The goal is to explore sales performance and present insights through clear visu
 ### 2. Product Revenue
 ![Product Revenue](product_revenue.png)
 
+🔍 Business Insights
+
+- Electronics is the highest revenue-generating product category.
+- Accessories contribute significantly less revenue than Electronics.
+- Laptops generate the highest revenue among all products.
+- Mobile phones are the second-highest revenue-generating products.
+- Mouse, Keyboard and Headphones generate comparatively lower revenue.
+
+📌 Conclusion
+
+The analysis highlights the importance of Electronics and Laptop sales in overall revenue generation. These insights can help businesses understand product performance and make better sales decisions.
+
 ## 🔍 Key Analysis
 
 - Analyzed retail sales data using Python.
